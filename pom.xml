@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.example</groupId>
-    <artifactId>spring-course-lesson1</artifactId>
+    <artifactId>spring-course-lesson2</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
@@ -18,7 +18,7 @@
         <dependency>
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-lang3</artifactId>
-            <version>3.17.0</version> <!-- А у меня уже есть 3.20. :D -->
+            <version>3.20.0</version>
         </dependency>
     </dependencies>
 
